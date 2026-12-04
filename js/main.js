@@ -95,7 +95,10 @@ document.documentElement.classList.add('js');
     boton.textContent = 'Enviando…';
     try {
       // Google no deja leer su respuesta (modo no-cors): si no hay error de red, se da por enviado
-      await fetch(FORMULARIO_ENVIO, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(form)) });
+      // Solo se envían las preguntas con código de Google (entry.números)
+      const datos = new URLSearchParams();
+      new FormData(form).forEach((valor, nombre) => { if (/^entry\.\d+$/.test(nombre)) datos.append(nombre, valor); });
+      await fetch(FORMULARIO_ENVIO, { method: 'POST', mode: 'no-cors', body: datos });
       form.reset();
       form.hidden = true;
       gracias.hidden = false;

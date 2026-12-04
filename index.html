@@ -74,6 +74,7 @@
       <p class="saloon__titulo">Índice</p>
       <a href="#plan">El plan</a>
       <a href="#dress">Dress code</a>
+      <a href="#concurso">Concurso</a>
       <a href="#equipo">El equipo</a>
       <a href="#preguntas">Preguntas</a>
     </div>
@@ -114,8 +115,17 @@
     <p class="momento__hora">14:00</p>
     <div class="momento__cuerpo">
       <h3>Picnic</h3>
-      <p>Lo organizo yo: no tenéis que traer nada.</p>
+      <p>Lo organizo yo: no tenéis que traer nada. Mientras, la poll station está abierta.</p>
       <img src="img/picnic.webp" width="900" height="605" loading="lazy" alt="Dos vaqueros descansando junto al fuego">
+    </div>
+  </article>
+
+  <article class="momento aparece">
+    <p class="momento__hora">16:00</p>
+    <div class="momento__cuerpo">
+      <h3>Entrega de premios</h3>
+      <p>Se abren las urnas: La más cowboy, Mejor vestida y El look más creativo. Premio sorpresa.</p>
+      <img src="img/premios.webp" width="900" height="597" loading="lazy" alt="Reina del rodeo saludando a caballo">
     </div>
   </article>
 
@@ -140,6 +150,23 @@
   </div>
 </section>
 
+<!-- ============ CONCURSO ============ -->
+<section class="seccion seccion--clara centrado" id="concurso">
+  <p class="antetitulo">Concurso</p>
+  <h2>Se buscan<br>las mejor vestidas</h2>
+  <p>Tres categorías, tres ganadoras y un premio sorpresa para cada una. Ponte guapa, que hay jurado.</p>
+  <div class="urna aparece">
+    <p class="urna__titulo">Poll station</p>
+    <img src="img/votacion.webp" width="900" height="655" loading="lazy" alt="Tres mujeres con sombrero votando en una urna antigua">
+    <ol class="pasos">
+      <li><span>1</span>Coge tu papeleta en la mesa electoral.</li>
+      <li><span>2</span>Vota en secreto en la cabina: una nominada por categoría.</li>
+      <li><span>3</span>Mete tu papeleta en la urna. Se vota durante el picnic.</li>
+    </ol>
+    <p class="urna__pie">Premios a las 16:00</p>
+  </div>
+</section>
+
 <!-- ============ EL EQUIPO (FORMULARIO) ============ -->
 <section class="seccion seccion--oscura" id="equipo">
   <img class="aparece" src="img/amazona.webp" width="800" height="553" loading="lazy" alt="Amazona al galope con sombrero">
@@ -160,6 +187,14 @@
       <label class="opcion"><input type="radio" name="entry.1019536512" value="Sí, y me apaño para llegar" required>Sí, y me apaño para llegar</label>
       <label class="opcion"><input type="radio" name="entry.1019536512" value="Sí, si me ayudas con el transporte">Sí, si me ayudas con el transporte</label>
       <label class="opcion"><input type="radio" name="entry.1019536512" value="No puedo, pero brindo desde lejos">No puedo, pero brindo desde lejos</label>
+    </fieldset>
+
+    <!-- El código de esta pregunta (entry.BAILE) se sustituye cuando se cree en Google Forms -->
+    <fieldset class="campo">
+      <legend>¿Te apuntas a bailar?</legend>
+      <span class="campo__ayuda">Para reservar una clase de nuestro tamaño.</span>
+      <label class="opcion"><input type="radio" name="entry.BAILE" value="¡A bailar!">¡A bailar!</label>
+      <label class="opcion"><input type="radio" name="entry.BAILE" value="Miro desde la grada">Miro desde la grada</label>
     </fieldset>
 
     <label class="campo">¿Desde dónde vendrías?
@@ -211,6 +246,10 @@
   <details>
     <summary>¿Tengo que llevar algo al picnic?</summary>
     <p>Nada, lo organizo yo. Solo dime si tienes alguna alergia.</p>
+  </details>
+  <details>
+    <summary>¿Y si de verdad no quiero bailar?</summary>
+    <p>Me encantaría verte bailar, pero si no, te espero en la grada animando. Márcalo en el formulario para reservar la clase.</p>
   </details>
 </section>
 

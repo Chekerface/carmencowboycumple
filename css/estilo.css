@@ -94,7 +94,7 @@ a { color: inherit; }
 .saloon__indice {
   position: absolute; inset: 40px 30px 24px;
   background: var(--papel); border: 2px solid var(--tinta);
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
 }
 .saloon__indice a, .saloon__titulo { font-family: var(--fuente-titulo); font-size: 1.25rem; }
 .saloon__titulo { font-size: 1.6rem; }
@@ -131,6 +131,22 @@ a { color: inherit; }
 
 .looks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: end; }
 .looks img { width: 100%; height: 190px; object-fit: contain; }
+
+/* ---------- Concurso ---------- */
+.urna {
+  border: 3px double var(--tinta); background: var(--papel);
+  padding: 20px 16px; display: flex; flex-direction: column; gap: 14px; text-align: left;
+}
+.urna img { mix-blend-mode: multiply; }
+.urna__titulo { font-family: var(--fuente-titulo); font-size: 1.5rem; text-align: center; }
+.urna__pie { font-family: var(--fuente-titulo); font-size: 1.05rem; text-align: center; }
+.pasos { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.pasos li { display: grid; grid-template-columns: 34px 1fr; gap: 10px; align-items: start; font-size: .9rem; }
+.pasos span {
+  width: 30px; height: 30px; border: 2px solid var(--tinta); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--fuente-titulo); font-size: .95rem;
+}
 
 /* ---------- Formulario ---------- */
 .formulario {
