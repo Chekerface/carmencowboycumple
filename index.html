@@ -145,10 +145,51 @@
   <img class="aparece" src="img/amazona.webp" width="800" height="553" loading="lazy" alt="Amazona al galope con sombrero">
   <h2>El equipo</h2>
   <p class="centrado">Necesito saber con quién cuento y qué necesitáis de mí. Responde antes del 15 de enero.</p>
-  <div class="formulario">
-    <!-- El enlace del Google Form se pone en js/main.js (ENLACE_FORMULARIO) -->
-    <iframe id="formulario" title="Formulario de asistencia" loading="lazy" hidden>Cargando…</iframe>
-    <p class="formulario__aviso" id="formulario-aviso">El formulario estará aquí muy pronto.</p>
+  <!--
+    Formulario propio: las respuestas se envían a tu Google Form y caen en la hoja de Drive.
+    Cada "name" (entry.XXXX) es el código de una pregunta del Google Form.
+    Si cambias una pregunta u opción en Google, cámbiala igual aquí (las opciones deben coincidir letra a letra).
+  -->
+  <form class="formulario" id="formulario" novalidate>
+    <label class="campo">Nombre y apellidos
+      <input type="text" name="entry.1887194930" autocomplete="name" required>
+    </label>
+
+    <fieldset class="campo">
+      <legend>¿Vienes?</legend>
+      <label class="opcion"><input type="radio" name="entry.1019536512" value="Sí, y me apaño para llegar" required>Sí, y me apaño para llegar</label>
+      <label class="opcion"><input type="radio" name="entry.1019536512" value="Sí, si me ayudas con el transporte">Sí, si me ayudas con el transporte</label>
+      <label class="opcion"><input type="radio" name="entry.1019536512" value="No puedo, pero brindo desde lejos">No puedo, pero brindo desde lejos</label>
+    </fieldset>
+
+    <label class="campo">¿Desde dónde vendrías?
+      <span class="campo__ayuda">Para organizar coches o BlaBlaCar.</span>
+      <input type="text" name="entry.754616846">
+    </label>
+
+    <fieldset class="campo">
+      <legend>Si hay que poner entre 10 y 20 €, ¿te viene bien?</legend>
+      <label class="opcion"><input type="radio" name="entry.820434452" value="Sí">Sí</label>
+      <label class="opcion"><input type="radio" name="entry.820434452" value="Prefiero hablarlo contigo">Prefiero hablarlo contigo</label>
+    </fieldset>
+
+    <label class="campo">¿Vienes con acompañante? ¿Quién?
+      <input type="text" name="entry.251672024">
+    </label>
+
+    <label class="campo">Alergias o intolerancias
+      <span class="campo__ayuda">El picnic lo pongo yo, no tienes que traer nada.</span>
+      <textarea name="entry.970822125" rows="3"></textarea>
+    </label>
+
+    <p class="formulario__error" id="formulario-error" role="alert" hidden></p>
+    <button type="submit" class="formulario__enviar">Me apunto al equipo</button>
+  </form>
+
+  <div class="formulario formulario__gracias" id="formulario-gracias" tabindex="-1" hidden>
+    <p class="formulario__titulo">¡Apuntada al equipo!</p>
+    <p>Guarda la fecha: sábado 3 de abril de 2027. Nos vemos en el rodeo.</p>
+    <button type="button" class="boton" id="otra-respuesta">Enviar otra respuesta</button>
   </div>
 </section>
 

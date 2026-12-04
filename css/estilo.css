@@ -133,9 +133,34 @@ a { color: inherit; }
 .looks img { width: 100%; height: 190px; object-fit: contain; }
 
 /* ---------- Formulario ---------- */
-.formulario { background: #fff; border: 6px solid var(--papel); }
-.formulario iframe { display: block; width: 100%; height: 1500px; border: 0; }
-.formulario__aviso { color: var(--tinta); background: var(--papel); padding: 24px; text-align: center; }
+.formulario {
+  background: var(--papel); color: var(--tinta);
+  padding: 20px; display: flex; flex-direction: column; gap: 20px;
+}
+.campo { display: flex; flex-direction: column; gap: 6px; font-weight: 700; font-size: .95rem; margin: 0; padding: 0; border: 0; min-width: 0; }
+.campo legend { padding: 0; margin-bottom: 8px; }
+.campo__ayuda { font-weight: 400; font-size: .8rem; color: var(--gris); }
+.campo input[type="text"], .campo textarea {
+  width: 100%; min-height: 46px; padding: 8px 10px;
+  border: 2px solid var(--tinta); border-radius: 0;
+  background: var(--papel-claro); color: var(--tinta);
+  font: 400 1rem var(--fuente-texto); /* 16px: evita el zoom automático en iPhone */
+}
+.campo textarea { resize: vertical; }
+.campo input:focus, .campo textarea:focus { outline: 3px solid var(--oxido); outline-offset: 1px; }
+.opcion { display: flex; align-items: center; gap: 10px; min-height: 40px; font-weight: 400; cursor: pointer; }
+.opcion input { width: 22px; height: 22px; margin: 0; flex: none; accent-color: var(--oxido); }
+.campo--falta input[type="text"] { border-color: var(--oxido); }
+.campo--falta legend, .campo--falta { color: var(--oxido); }
+.formulario__error { color: var(--oxido); font-weight: 700; }
+.formulario__enviar {
+  min-height: 52px; border: 0; cursor: pointer;
+  background: var(--oxido); color: var(--papel-claro);
+  font-family: var(--fuente-titulo); font-size: 1.15rem;
+}
+.formulario__enviar:disabled { opacity: .6; cursor: wait; }
+.formulario__gracias { text-align: center; align-items: center; }
+.formulario__titulo { font-family: var(--fuente-titulo); font-size: 1.6rem; }
 
 /* ---------- Preguntas ---------- */
 details { border-top: 2px solid var(--tinta); padding-top: 10px; }

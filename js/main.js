@@ -2,9 +2,9 @@
    Cumple cowboy de Carmen · lo que se mueve en la web
    ========================================================= */
 
-// 1) Pega aquí el "ENLACE PARA LA WEB" que te da el script del formulario
-//    (termina en ?embedded=true). Mientras esté vacío, sale un aviso.
-const ENLACE_FORMULARIO = 'https://docs.google.com/forms/d/e/1FAIpQLSd7qcDx3Jp7LUxKIfLdU8gcuZPegBdA9R7LL9JBXYny6Bwa7Q/viewform?embedded=true';
+// 1) Google Form al que se envían las respuestas del formulario de la web
+const FORMULARIO_ENVIO = 'https://docs.google.com/forms/d/e/1FAIpQLSd7qcDx3Jp7LUxKIfLdU8gcuZPegBdA9R7LL9JBXYny6Bwa7Q/formResponse';
+const FORMULARIO_GOOGLE = 'https://docs.google.com/forms/d/e/1FAIpQLSd7qcDx3Jp7LUxKIfLdU8gcuZPegBdA9R7LL9JBXYny6Bwa7Q/viewform';
 
 // 2) Datos del evento (se usan para la cuenta atrás y el calendario)
 const EVENTO = {
@@ -66,11 +66,51 @@ document.documentElement.classList.add('js');
   elementos.forEach((el) => obs.observe(el));
 })();
 
-// ---------- Formulario de Google ----------
+// ---------- Formulario (envía a Google Forms) ----------
 (function formulario() {
-  if (!ENLACE_FORMULARIO) return;
-  const iframe = document.getElementById('formulario');
-  iframe.src = ENLACE_FORMULARIO;
-  iframe.hidden = false;
-  document.getElementById('formulario-aviso').hidden = true;
+  const form = document.getElementById('formulario');
+  const error = document.getElementById('formulario-error');
+  const gracias = document.getElementById('formulario-gracias');
+  const boton = form.querySelector('.formulario__enviar');
+
+  const mostrarError = (texto) => { error.textContent = texto; error.hidden = false; };
+
+  form.addEventListener('submit', async (evento) => {
+    evento.preventDefault();
+    error.hidden = true;
+    form.querySelectorAll('.campo--falta').forEach((c) => c.classList.remove('campo--falta'));
+
+    // Comprobar las preguntas obligatorias
+    const faltan = [...form.querySelectorAll('[required]')].filter((campo) =>
+      campo.type === 'radio' ? !form.querySelector(`[name="${campo.name}"]:checked`) : !campo.value.trim()
+    );
+    if (faltan.length) {
+      faltan.forEach((campo) => campo.closest('.campo').classList.add('campo--falta'));
+      mostrarError('Falta tu nombre o decirme si vienes.');
+      faltan[0].focus();
+      return;
+    }
+
+    boton.disabled = true;
+    boton.textContent = 'Enviando…';
+    try {
+      // Google no deja leer su respuesta (modo no-cors): si no hay error de red, se da por enviado
+      await fetch(FORMULARIO_ENVIO, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(form)) });
+      form.reset();
+      form.hidden = true;
+      gracias.hidden = false;
+      gracias.focus();
+    } catch (e) {
+      mostrarError('No se ha podido enviar. Revisa tu conexión o responde aquí: ' + FORMULARIO_GOOGLE);
+    } finally {
+      boton.disabled = false;
+      boton.textContent = 'Me apunto al equipo';
+    }
+  });
+
+  document.getElementById('otra-respuesta').addEventListener('click', () => {
+    gracias.hidden = true;
+    form.hidden = false;
+    form.querySelector('input').focus();
+  });
 })();
