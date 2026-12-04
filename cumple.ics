@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Carmen//Cumple cowboy//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cumple-cowboy-carmen-2027@chekerface.github.io
+DTSTAMP:20261204T150000Z
+DTSTART:20270403T093000Z
+DTEND:20270403T180000Z
+SUMMARY:Cumple cowboy de Carmen
+LOCATION:Centro Cultural Pablo Ruiz Picasso\, Calle de la Cruz 42\, Torremolinos
+DESCRIPTION:Line dancing\, picnic y juegos. Toda la info: https://chekerface.github.io/carmencowboycumple/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Mañana es el cumple cowboy
+END:VALARM
+END:VEVENT
+END:VCALENDAR

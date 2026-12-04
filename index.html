@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Que Google y otros buscadores NO indexen la web -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>¡Estás invitada! · Cumple cowboy de Carmen</title>
+  <meta name="description" content="Sábado 3 de abril de 2027 · CC Pablo Ruiz Picasso, Torremolinos. Line dancing, picnic y juegos.">
+  <meta name="theme-color" content="#1E1A17">
+
+  <!-- Vista previa al compartir por WhatsApp, Telegram, etc. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="¡Estás invitada a mi 27 cumpleaños cowboy!">
+  <meta property="og:description" content="Sábado 3 de abril · Torremolinos. Line dancing, picnic y juegos.">
+  <meta property="og:image" content="https://chekerface.github.io/carmencowboycumple/img/compartir.jpg">
+  <meta property="og:url" content="https://chekerface.github.io/carmencowboycumple/">
+
+  <link rel="icon" href="img/estrella.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<!-- ============ PORTADA ============ -->
+<header class="portada">
+  <svg class="estrella estrella--1" aria-hidden="true" viewBox="0 0 24 24"><use href="#estrella"/></svg>
+  <svg class="estrella estrella--2" aria-hidden="true" viewBox="0 0 24 24"><use href="#estrella"/></svg>
+  <h1 class="titulo">¡Estás<br>invitada!</h1>
+  <p class="subtitulo">a mi 27 cumpleaños cowboy</p>
+  <img class="portada__foto" src="img/hero-rodeo.webp" width="1200" height="1055"
+       alt="Jinete de pie sobre un caballo encabritado ante la multitud">
+  <div class="portada__datos">
+    <div class="datos">
+      <div><p class="datos__grande">3 abril</p><p>Sábado · 2027</p></div>
+      <div><p class="datos__grande">Torremolinos</p><p>CC Pablo Ruiz Picasso</p></div>
+    </div>
+    <p class="portada__lema">Line dancing · Picnic · Juegos</p>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ CUENTA ATRÁS Y BOTONES ============ -->
+<section class="guardar">
+  <p class="antetitulo">Faltan</p>
+  <div class="cuenta">
+    <span class="cuenta__numero" id="dias">–</span>
+    <span class="cuenta__texto">días</span>
+  </div>
+  <p class="guardar__texto">Guarda la fecha y el lugar</p>
+  <div class="botones">
+    <a class="boton boton--lleno" id="google-calendar" target="_blank" rel="noopener" href="#">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+      Añadir a Google Calendar
+    </a>
+    <div class="botones__fila">
+      <a class="boton" href="cumple.ics" download="cumple-cowboy-carmen.ics">iPhone / Outlook</a>
+      <a class="boton" target="_blank" rel="noopener"
+         href="https://www.google.com/maps/search/?api=1&amp;query=Centro+Cultural+Pablo+Ruiz+Picasso%2C+Calle+de+la+Cruz+42%2C+Torremolinos">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Cómo llegar
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÍNDICE: PUERTAS DE SALOON ============ -->
+<nav class="saloon" aria-label="Índice">
+  <div class="saloon__marco" id="saloon">
+    <div class="saloon__indice">
+      <p class="saloon__titulo">Índice</p>
+      <a href="#plan">El plan</a>
+      <a href="#dress">Dress code</a>
+      <a href="#equipo">El equipo</a>
+      <a href="#preguntas">Preguntas</a>
+    </div>
+    <button class="saloon__puertas" id="abrir-puertas" aria-expanded="false" aria-controls="saloon">
+      <span class="puerta puerta--izq" aria-hidden="true"></span>
+      <span class="puerta puerta--der" aria-hidden="true"></span>
+      <span class="visualmente-oculto">Abrir las puertas del saloon</span>
+    </button>
+  </div>
+  <p class="saloon__pista" id="pista-puertas">Toca las puertas para entrar</p>
+</nav>
+
+<!-- ============ EL PLAN ============ -->
+<section class="seccion seccion--clara" id="plan">
+  <h2>El plan</h2>
+  <img class="plan__lazo aparece" src="img/lazo.webp" width="800" height="878" loading="lazy"
+       alt="Vaquero saltando dentro de su lazo">
+
+  <article class="momento aparece">
+    <p class="momento__hora">11:30</p>
+    <div class="momento__cuerpo">
+      <h3>Reunimos al equipo</h3>
+      <p>En la puerta del CC Pablo Ruiz Picasso.</p>
+      <img src="img/forajidos.webp" width="1000" height="711" loading="lazy" alt="Pandilla de forajidos caminando">
+    </div>
+  </article>
+
+  <article class="momento aparece">
+    <p class="momento__hora">12:30</p>
+    <div class="momento__cuerpo">
+      <h3>Clase de line dancing</h3>
+      <p>Nadie sabe bailar, por eso hay clase.</p>
+      <img src="img/line-dance.webp" width="900" height="409" loading="lazy" alt="Fila de bailarines con sombrero">
+    </div>
+  </article>
+
+  <article class="momento aparece">
+    <p class="momento__hora">14:00</p>
+    <div class="momento__cuerpo">
+      <h3>Picnic</h3>
+      <p>Lo organizo yo: no tenéis que traer nada.</p>
+      <img src="img/picnic.webp" width="900" height="605" loading="lazy" alt="Dos vaqueros descansando junto al fuego">
+    </div>
+  </article>
+
+  <article class="momento aparece">
+    <p class="momento__hora">Tarde</p>
+    <div class="momento__cuerpo">
+      <h3>Y lo que la tarde aguante</h3>
+      <p>Juegos, brindis y lo que surja.</p>
+      <img src="img/brindis.webp" width="800" height="670" loading="lazy" alt="Brindis con jarra de cerveza">
+    </div>
+  </article>
+</section>
+
+<!-- ============ DRESS CODE ============ -->
+<section class="seccion" id="dress">
+  <h2>Dress code</h2>
+  <p class="centrado">Sombrero, botas, flecos, cuadros, vaquero. Ven como quieras, pero ven con actitud y ganas de pasarlo bien. ¿Sin sombrero? Tranqui, yo tampoco tengo.</p>
+  <div class="looks">
+    <img class="aparece" src="img/look1.webp" width="400" height="1062" loading="lazy" alt="Look 1: vaquero con tirantes y pañuelo">
+    <img class="aparece" src="img/look2.webp" width="400" height="814" loading="lazy" alt="Look 2: chaleco negro y gorra">
+    <img class="aparece" src="img/look3.webp" width="500" height="589" loading="lazy" alt="Look 3: traje western bordado y sombrero">
+  </div>
+</section>
+
+<!-- ============ EL EQUIPO (FORMULARIO) ============ -->
+<section class="seccion seccion--oscura" id="equipo">
+  <img class="aparece" src="img/amazona.webp" width="800" height="553" loading="lazy" alt="Amazona al galope con sombrero">
+  <h2>El equipo</h2>
+  <p class="centrado">Necesito saber con quién cuento y qué necesitáis de mí. Responde antes del 15 de enero.</p>
+  <div class="formulario">
+    <!-- El enlace del Google Form se pone en js/main.js (ENLACE_FORMULARIO) -->
+    <iframe id="formulario" title="Formulario de asistencia" loading="lazy" hidden>Cargando…</iframe>
+    <p class="formulario__aviso" id="formulario-aviso">El formulario estará aquí muy pronto.</p>
+  </div>
+</section>
+
+<!-- ============ PREGUNTAS ============ -->
+<section class="seccion" id="preguntas">
+  <h2>Preguntas</h2>
+  <details>
+    <summary>¿Y si no tengo sombrero?</summary>
+    <p>No pasa nada, yo tampoco tengo.</p>
+  </details>
+  <details>
+    <summary>¿Se puede aparcar? ¿Y si no tengo coche?</summary>
+    <p>Hay sitio para aparcar. Si no vienes en coche, hay BlaBlaCars a Torremolinos, y si necesitas ayuda, márcalo en el formulario.</p>
+  </details>
+  <details>
+    <summary>¿Puedo llevar acompañante?</summary>
+    <p>Claro. Es un plan LGBT friendly, así que trae solo a gente que sume y con la que todo el mundo esté a gusto. Con eso, quien sea es bienvenido aunque no le conozca.</p>
+  </details>
+  <details>
+    <summary>¿Tengo que llevar algo al picnic?</summary>
+    <p>Nada, lo organizo yo. Solo dime si tienes alguna alergia.</p>
+  </details>
+</section>
+
+</main>
+
+<footer class="pie">
+  <p class="pie__grande">¡Nos vemos en el rodeo!</p>
+  <p>Carmen J. · 3·04·2027</p>
+</footer>
+
+<!-- Dibujo de la estrella, reutilizado arriba -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="estrella" viewBox="0 0 24 24">
+    <path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/>
+  </symbol>
+</svg>
+
+<script src="js/main.js"></script>
+</body>
+</html>
