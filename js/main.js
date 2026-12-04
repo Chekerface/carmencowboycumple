@@ -4,7 +4,7 @@
 
 // 1) Pega aquí el "ENLACE PARA LA WEB" que te da el script del formulario
 //    (termina en ?embedded=true). Mientras esté vacío, sale un aviso.
-const ENLACE_FORMULARIO = '';
+const ENLACE_FORMULARIO = 'https://docs.google.com/forms/d/e/1FAIpQLSd7qcDx3Jp7LUxKIfLdU8gcuZPegBdA9R7LL9JBXYny6Bwa7Q/viewform?embedded=true';
 
 // 2) Datos del evento (se usan para la cuenta atrás y el calendario)
 const EVENTO = {
